@@ -1,2 +1,6 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Kernel sources are Linux/Unix files: store and check out with LF everywhere.
+* text=auto eol=lf
+
+# Windows-only helper scripts, if any are added later, keep CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
