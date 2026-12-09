@@ -70,18 +70,7 @@ make -j$(nproc) O=out zImage
 - MediaTek / TCL 原始代码版权归其各自所有者；vanilla Linux 部分版权归 Linux 内核贡献者。
 
 分发或二次修改时请保留上述版权与许可声明。
-
-## 发布到 GitHub
-
-```sh
-tar xf linux-4.4.302-a3a84g-*.tar.xz
-cd linux-4.4.302-a3a84g
-git init && git add . && git commit -m "Linux 4.4.302 for a3a84g (MT6739)"
-git remote add origin git@github.com:<user>/<repo>.git
-git push -u origin main
-```
-
-建议使用**单次提交**（或 `git filter-repo` 清理）再推送：开发过程中曾把 `out/` 构建产物提交进本地历史，完整历史会包含数 GB 的二进制对象，不适合直接推到 GitHub。
+repo` 清理）再推送：开发过程中曾把 `out/` 构建产物提交进本地历史，完整历史会包含数 GB 的二进制对象，不适合直接推到 GitHub。
 
 ## 免责声明
 
